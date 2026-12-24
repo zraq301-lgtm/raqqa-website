@@ -3,13 +3,14 @@
   "short_name": "رِقَّة",
   "lang": "ar",
   "dir": "rtl",
-  "start_url": "/",
+  "start_url": "https://raqqa-site.pages.dev/",
+  "scope": "https://raqqa-site.pages.dev/",
   "display": "standalone",
   "background_color": "#fffdfb",
   "theme_color": "#b07595",
   "icons": [
     {
-      "src": "/favicon.svg",
+      "src": "https://raqqa-site.pages.dev/favicon.svg",
       "sizes": "any",
       "type": "image/svg+xml"
     }

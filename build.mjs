@@ -694,7 +694,7 @@ function page404() {
   <div class="wrap"><h1>الصفحة مش موجودة</h1><p class="lead">الرابط قديم أو مكتوب غلط.</p></div>
 </section>
 <section class="wrap section">
-  <a class="btn btn-primary" href="/index.html">رجوع للرئيسية</a>
+  <a class="btn btn-primary" href="${SITE_URL ? SITE_URL + '/' : '/index.html'}">رجوع للرئيسية</a>
 </section>`;
   write('404.html', layout({ title: '٤٠٤', description: 'الصفحة غير موجودة.', content, active: '' }));
 }
@@ -757,6 +757,9 @@ ${urls.map((u) => `  <url><loc>${SITE_URL}${u}</loc><changefreq>weekly</changefr
   fs.mkdirSync(path.join(DIST, 'assets/cards'), { recursive: true });
   fs.writeFileSync(path.join(DIST, 'assets/cards/og.svg'), cardSvg({ title: `${cfg.name} — ${cfg.tagline}`, kicker: 'الموقع الرسمي للتطبيق', accent: 'mauve' }));
 
+  // GitHub Pages: منع Jekyll
+  fs.writeFileSync(path.join(DIST, '.nojekyll'), '');
+
   // manifest
   fs.writeFileSync(
     path.join(DIST, 'manifest.webmanifest'),
@@ -766,11 +769,12 @@ ${urls.map((u) => `  <url><loc>${SITE_URL}${u}</loc><changefreq>weekly</changefr
         short_name: cfg.name,
         lang: 'ar',
         dir: 'rtl',
-        start_url: '/',
+        start_url: SITE_URL ? SITE_URL + '/' : './',
+        scope: SITE_URL ? SITE_URL + '/' : './',
         display: 'standalone',
         background_color: '#fffdfb',
         theme_color: cfg.themeColor,
-        icons: [{ src: '/favicon.svg', sizes: 'any', type: 'image/svg+xml' }],
+        icons: [{ src: SITE_URL ? SITE_URL + '/favicon.svg' : 'favicon.svg', sizes: 'any', type: 'image/svg+xml' }],
       },
       null,
       2
