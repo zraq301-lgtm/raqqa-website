@@ -9,7 +9,9 @@
   "supportEmail": "abdullahawadah1318@gmail.com",
   "admobPublisherId": "pub-8025494804759906",
   "admobCertAuthorityId": "f08c47fec0942fa0",
-  "extraAppAdsLines": [],
+  "extraAppAdsLines": [
+    "unity.com, 164667100, DIRECT, 96cabb5fbdde37a7"
+  ],
   "locale": "ar",
   "dir": "rtl",
   "themeColor": "#b07595",
