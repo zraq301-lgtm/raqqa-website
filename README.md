@@ -69,3 +69,15 @@ SITE_URL=https://example.com node build.mjs
 ## ملاحظة
 
 المحتوى الطبي في المقالات للتوعية العامة، وليس بديلًا عن استشارة طبيب أو متخصص.
+
+## صور من الموقع
+
+| الرئيسية | مقال |
+| --- | --- |
+| ![الرئيسية](docs/preview/home.png) | ![مقال](docs/preview/article.png) |
+
+| المنتدى | سياسة الخصوصية |
+| --- | --- |
+| ![المنتدى](docs/preview/forum.png) | ![الخصوصية](docs/preview/privacy.png) |
+
+![شكل الموبايل](docs/preview/mobile.png)
