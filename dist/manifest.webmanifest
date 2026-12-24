@@ -1,0 +1,17 @@
+{
+  "name": "رِقَّة — أنوثة وتمكين",
+  "short_name": "رِقَّة",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fffdfb",
+  "theme_color": "#b07595",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
