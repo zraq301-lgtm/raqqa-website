@@ -351,7 +351,7 @@ li { margin-bottom: 0.4em; }
 }
 .thread-item h3 { margin: 0; font-size: 1.02rem; }
 .thread-item h3 a { color: var(--ink); }
-.thread-item .meta { padding-top: 4px; }
+.thread-item .meta { padding-top: 2px; margin-top: 0; }
 .thread-body { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; box-shadow: var(--shadow-sm); }
 .reply {
   background: #fff; border: 1px solid var(--line); border-radius: var(--radius-sm);
